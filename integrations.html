@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Integrations</title>
+<meta name="description" content="Workday Orchestrations and Studio integrations: payroll inputs, equity payments, payroll interfaces, contractor feeds and automated HR processes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Saketh Reddy Muthyala</a>
+    <nav class="navlinks">
+      <a href="avatar.html">Workday AI Agent</a>
+      <a href="ai.html">Workday MCP</a>
+      <a href="apps.html">Workday Extend Apps</a>
+      <a href="integrations.html" aria-current="page">Workday Studio Integrations</a>
+      <a class="hide-sm" href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:32px">
+    <div class="wrap">
+      <div class="eyebrow">04 · Studio integrations</div>
+      <h1>The plumbing that paychecks depend on</h1>
+      <p class="lede">More than a decade of Workday integrations, from payroll interfaces for a multi-country payroll provider to the Studio builds that turn benefit and equity events into pay. Vendor and system names are generic.</p>
+      <div class="stats" style="margin-top:28px">
+        <div class="stat"><b><span class="todo">[6]</span></b><span>Studio integrations built from scratch at my current employer</span></div>
+        <div class="stat"><b><span class="todo">[130]</span></b><span>production integrations I help keep healthy</span></div>
+        <div class="stat"><b>15+</b><span>vendors in integration design sessions</span></div>
+        <div class="stat"><b>0</b><span>critical defects at go-live on the payroll builds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Studio integrations</div>
+      <h2>Payroll and HR data in and out of Workday</h2>
+      <div class="tablewrap">
+      <table class="builds">
+        <thead><tr><th>Integration</th><th>What it does</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td><a href="case-study.html">Benefit enrollments → payroll inputs</a></td>
+            <td>Rebuilt for a new benefits administrator: validates the file, maps plans to pay components, handles changes, terminations and retro adjustments, and reports anything that fails before the pay run.</td>
+            <td><span class="todo">[X]%</span> success vs a 98% target · 0 critical defects · live by Apr 2026</td></tr>
+          <tr><td>Equity vesting → off-cycle payments (×2)</td>
+            <td>Two inbound integrations from an equity plan administrator, one for RSA/RSU and one for SOP/SAR, that create on-demand off-cycle payments at each vest.</td>
+            <td>Live for the Feb 2026 vesting events · <span class="todo">[X]%</span> UAT success</td></tr>
+          <tr><td>Contractor feed from a vendor management system</td>
+            <td>Hires, changes and ends contingent workers from a daily file: create position, contract, job change, organization moves, names and contact details.</td>
+            <td>Company assignment reworked and regression-tested in a sandbox before go-live</td></tr>
+          <tr><td>Award program → pay inputs</td>
+            <td>Loads recognition awards as pay inputs through public web services.</td>
+            <td>Consulting build</td></tr>
+          <tr><td>Equity tax deductions</td>
+            <td>Studio logic that deducts the right taxes across every vesting event and keeps worker data current in downstream vendor systems.</td>
+            <td>Consulting build</td></tr>
+          <tr><td>New hires from a contingent workforce system</td>
+            <td>Loads new hires from an external staffing platform into Workday.</td>
+            <td>Consulting build</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Interfaces &amp; security</div>
+      <h2>Payroll interfaces, connectors and secure file flows</h2>
+      <div class="cards three">
+        <div class="card"><h3>Payroll Interface (PICOF)</h3><p>Full and change files to a multi-country payroll provider, with effective-dated worker and compensation changes.</p><div class="tags"><span class="tag">Payroll</span><span class="tag">Multi-country</span></div></div>
+        <div class="card"><h3>Payroll Effective Change Interface (PECI)</h3><p>Effective-dated change feeds that keep a third-party payroll in step with Workday.</p><div class="tags"><span class="tag">Payroll</span><span class="tag">PECI</span></div></div>
+        <div class="card"><h3>Core Connector: Worker</h3><p>Worker data feeds to an ERP and downstream vendors, with SOX audit reporting alongside.</p><div class="tags"><span class="tag">Core HCM</span><span class="tag">SOX</span></div></div>
+        <div class="card"><h3>Identity governance feed</h3><p>Joiner, mover and leaver events to an identity governance platform, behind a least-privilege integration user.</p><div class="tags"><span class="tag">Security</span></div></div>
+        <div class="card"><h3>Managed file transfer</h3><p>Vendor file deliveries moved onto one audited, central path, with legacy channels shut off.</p><div class="tags"><span class="tag">Security</span><span class="tag">Compliance</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Production support</div>
+      <!-- Integration production maintenance -->
+      <article class="project" style="border-top:0;padding-top:0">
+        <div>
+          <div class="eyebrow">Production support</div>
+          <h3>Integration maintenance</h3>
+          <p class="sub">Most integration work isn't new builds. It's keeping <span class="todo">[130]</span> production integrations correct as vendors, files and rules change.</p>
+          <ul class="facts">
+            <li><b>Scope:</b> payroll, benefits, contractor and compliance feeds</li>
+            <li><b>Tools:</b> Studio, EIB, calculated fields, custom reports</li>
+            <li><b>Practice:</b> sandbox first, regression files, a rollback plan for every change</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="points">
+            <li><strong>Benefits file → payroll inputs.</strong> Added a clear warning when a file row belongs to a terminated worker, and found that the original check had never fired because the API returns 0/1, not true/false. Proven with a 17-row regression file and a 314-row live load in a test tenant.</li>
+            <li><strong>Contractor feed from a vendor system.</strong> Switched company assignment to a new file column. Testing exposed a report returning a company <em>code</em> instead of its ID, which would have triggered needless organization changes on every row. Fixed and retested before go-live.</li>
+            <li><strong>ACA payroll file.</strong> The outbound file sent terminated workers' last-ever results every period. A last-completed-period filter cut it from 5,484 rows to the correct 1,916, verified line by line.</li>
+            <li><strong>Vendor files onto one secure path.</strong> Moving vendor file transfers to central managed file transfer, with legacy channels shut off. <span class="todo">[X]</span> migrated so far.</li>
+          </ul>
+        </div>
+      </article>
+      <p class="sub" style="margin-top:20px">How I work on any integration change: build in a sandbox, test with generated regression files that cover every path, compare outputs line by line, keep the original as a rollback, and deploy to production only after sign-off.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Saketh Reddy Muthyala</span><span>Views are my own. No employer or client data is shown on this site.</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extend Apps and Orchestrations</title>
+<meta name="description" content="Workday Extend apps and orchestrations: attendance tracking, test data automation and a talent review hub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Saketh Reddy Muthyala</a>
+    <nav class="navlinks">
+      <a href="avatar.html">Workday AI Agent</a>
+      <a href="ai.html">Workday MCP</a>
+      <a href="apps.html" aria-current="page">Workday Extend Apps</a>
+      <a href="integrations.html">Workday Studio Integrations</a>
+      <a class="hide-sm" href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:32px">
+    <div class="wrap">
+      <div class="eyebrow">03 · Extend apps &amp; orchestrations</div>
+      <h1>Workday apps people actually use</h1>
+      <p class="lede">Three Workday Extend applications, and the orchestrations that connect them to the rest of Workday and beyond. All of it was built and tested with AI agents doing the heavy lifting, and a person approving every change to a tenant.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+
+      <!-- In-Office Tracking -->
+      <article class="project">
+        <div>
+          <div class="eyebrow">Workday Extend app</div>
+          <h3>In-Office Tracking</h3>
+          <p class="sub">Employees see how many in-office days they've earned this quarter, live, without entering anything.</p>
+          <ul class="facts">
+            <li><b>Users:</b> employees, managers, HR</li>
+            <li><b>Size:</b> 21 PMD pages · 13 cards · 7 WQL queries · 3 security domains · 2 business objects</li>
+            <li><b>Connects to:</b> Absence, Prism (badge data), ServiceNow</li>
+            <li><b>Status:</b> presented to executives at Career Week · <span class="todo">[pilot status]</span></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="points">
+            <li><strong>Absence-aware counting.</strong> Combines time off, leaves of absence, accommodations, holidays and approved site closures with badge swipes to produce one number per quarter.</li>
+            <li><strong>Manager view.</strong> Limited to a manager's own direct reports, enforced in the app as well as by Workday security.</li>
+            <li><strong>Disputes in one click.</strong> "Report discrepancy" opens an HR case in ServiceNow. No emails back and forth.</li>
+            <li><strong>Badge data via Prism.</strong> Swipes are loaded from the data warehouse into a Prism table and read with WQL, so the app has no cross-system calls at runtime.</li>
+            <li><strong>AI-run QA pipeline.</strong> Testing runs as four Claude Code sessions (stage data, test, write the fix, apply the fix) that share a defect board and ask a person before each step.</li>
+          </ul>
+          <figure class="figure" style="margin-top:16px;aspect-ratio:16/9;display:grid;place-items:center"><span class="todo">[screenshot with demo data]</span></figure>
+        </div>
+      </article>
+
+      <!-- Test Data Manager -->
+      <article class="project">
+        <div>
+          <div class="eyebrow">Workday Extend app</div>
+          <h3>Test Data Manager</h3>
+          <p class="sub">Creating test workers and positions by hand takes testers hours. This app turns it into a short form.</p>
+          <ul class="facts">
+            <li><b>Users:</b> HRIS analysts and testers</li>
+            <li><b>Built with:</b> Extend pages, Orchestrations, Workday web services</li>
+            <li><b>Runs in:</b> non-production tenants only</li>
+            <li><b>Status:</b> Create Position working end to end · <span class="todo">[current scope]</span></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="points">
+            <li><strong>Real reference data.</strong> An orchestration quietly loads real IDs from the tenant, like job profiles, organizations and locations, into the form's dropdowns, so test data is valid on the first try.</li>
+            <li><strong>Tenant rules built in.</strong> The form handles the tenant's own requirements, such as a required region on every position, that make hand-built requests fail.</li>
+            <li><strong>Built to grow.</strong> Next up: contractor hires, job changes and organization moves, reusing request templates proven in production integrations.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Talent Management Hub -->
+      <article class="project">
+        <div>
+          <div class="eyebrow">Workday Extend app · consulting</div>
+          <h3>Talent Management Hub</h3>
+          <p class="sub">A talent review and succession app for managers, senior leaders and HR, modeled on Workday's own compensation review experience.</p>
+          <ul class="facts">
+            <li><b>Users:</b> managers, senior leaders, HR partners, talent admins</li>
+            <li><b>Size:</b> 8 business objects · 6 security domains (data model and security live)</li>
+            <li><b>Delivered:</b> architecture, mockups, a 7-part build-team video series</li>
+          </ul>
+          <p class="note">Shown generically, with no client name, branding or data.</p>
+        </div>
+        <div>
+          <ul class="points">
+            <li><strong>Review grid with a live 9-box.</strong> Performance and potential calculate a 9-box as reviewers edit, across a six-stage review cycle.</li>
+            <li><strong>Leaders act for their whole organization.</strong> Security lets a leader read and save for organizations below them, never sideways or above. I proved this in five technical spikes before building the real pages.</li>
+            <li><strong>Tested at scale.</strong> A 45-organization, 187-worker tree rolls up in under a second, with a 174-employee grid in about 2 seconds.</li>
+            <li><strong>Explained, not just built.</strong> An architecture diagram, clickable mockups and a 13-minute whiteboard video series walk the build team through the full review cycle.</li>
+          </ul>
+        </div>
+      </article>
+
+
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Orchestrations</div>
+      <h2>The automation behind the apps</h2>
+      <div class="cards">
+        <div class="card"><h3>Tuition reimbursement</h3><p>An automated reimbursement process built on Workday's request framework, replacing a manual hand-off.</p><div class="tags"><span class="tag">Orchestrate</span><span class="tag">Requests</span></div></div>
+        <div class="card"><h3>Tenant clean-up</h3><p>Orchestrations that find and clear stale configuration and data in non-production tenants.</p><div class="tags"><span class="tag">Orchestrate</span></div></div>
+        <div class="card"><h3>HR case creation</h3><p>Opens a ServiceNow HR case from inside a Workday Extend app, carrying the employee's context with it.</p><div class="tags"><span class="tag">Orchestrate</span><span class="tag">ServiceNow</span></div></div>
+        <div class="card"><h3>Reference data loader</h3><p>Fetches live tenant reference IDs, like job profiles, organizations and locations, so test data forms are valid on the first try.</p><div class="tags"><span class="tag">Orchestrate</span><span class="tag">Web services</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Saketh Reddy Muthyala</span><span>Views are my own. No employer or client data is shown on this site.</span></div></footer>
+</body>
+</html>

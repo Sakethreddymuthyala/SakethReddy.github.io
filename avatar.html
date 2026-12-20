@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J.A.Y.A. AI Companion</title>
+<meta name="description" content="A voice-first 3D AI companion built on Claude that signs in to Workday as the user and answers out loud, designed first for blind and low-vision employees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Saketh Reddy Muthyala</a>
+    <nav class="navlinks">
+      <a href="avatar.html" aria-current="page">Workday AI Agent</a>
+      <a href="ai.html">Workday MCP</a>
+      <a href="apps.html">Workday Extend Apps</a>
+      <a href="integrations.html">Workday Studio Integrations</a>
+      <a class="hide-sm" href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="showcase hero">
+    <div class="wrap grid">
+      <div>
+        <div class="eyebrow">01 · AI Agent · Built on Claude</div>
+        <h1>J.A.Y.A.: Just Ask Your Assistant</h1>
+        <p class="lede" style="color:#eef1f3;font-size:21px;margin-top:-4px">An AI companion you talk to, not click through.</p>
+        <p class="lede">Workday is built for people who can see a screen and use a mouse. I wanted an employee to be able to just ask "How much time off do I have?" out loud and hear the answer. So I built Jaya, a 3D companion that listens, thinks with Claude, signs in to Workday as that person, and answers with a voice and a face.</p>
+        <div class="pillrow">
+          <span class="pill">3D avatar with lip-sync</span><span class="pill">Hands-free speech</span>
+          <span class="pill">Claude tool use</span><span class="pill">Workday OAuth, read-only</span>
+          <span class="pill">Screen-reader first</span><span class="pill">English + Telugu</span>
+        </div>
+      </div>
+      <div class="stage">
+        <img src="images/jaya-app.jpg" alt="Jaya, a 3D AI companion in a navy suit, smiling, with the Ask Jaya and Talk to Jaya controls below">
+        <span class="todo">[swap for a 20-second demo video]</span>
+        <div class="caption">Demo with test data in a Workday demo tenant. No real employee data.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap article">
+      <div class="results">
+        <div><b>3</b><span>Claude models, routed by how hard the question is</span></div>
+        <div><b>~1–4 s</b><span>speech recognition on local hardware, no cloud</span></div>
+        <div><b>0</b><span>write access to Workday. Every tool is read-only.</span></div>
+      </div>
+
+      <h2>Who it's for</h2>
+      <p>I designed it first for blind and low-vision employees, then for anyone on the move. I tried to think through the whole experience without a screen: sound cues instead of spinners, one key to start and stop, a screen-reader mode, and a spoken privacy check before it reads anything sensitive, like pay, out loud.</p>
+
+      <h2>How it works</h2>
+      <figure class="figure">
+        <svg viewBox="0 0 720 280" role="img" aria-label="Voice goes to on-device speech recognition, then Claude with tools, which calls Workday read-only as the user; the answer comes back as speech with lip-synced avatar">
+          <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="dg-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+          <rect class="dg-box" x="10" y="20" width="150" height="66" rx="10"/>
+          <text class="dg-t" x="85" y="48" text-anchor="middle">Employee speaks</text>
+          <text class="dg-s" x="85" y="68" text-anchor="middle">hands-free mic</text>
+
+          <rect class="dg-box" x="10" y="190" width="150" height="66" rx="10"/>
+          <text class="dg-t" x="85" y="218" text-anchor="middle">3D avatar answers</text>
+          <text class="dg-s" x="85" y="238" text-anchor="middle">voice + lip-sync</text>
+
+          <rect class="dg-box" x="215" y="20" width="150" height="66" rx="10"/>
+          <text class="dg-t" x="290" y="48" text-anchor="middle">Speech to text</text>
+          <text class="dg-s" x="290" y="68" text-anchor="middle">Whisper, on device</text>
+
+          <rect class="dg-key" x="215" y="110" width="290" height="80" rx="12"/>
+          <text class="dg-t" x="360" y="140" text-anchor="middle">Claude agent loop</text>
+          <text class="dg-s" x="360" y="162" text-anchor="middle">starts on Haiku · escalates to Sonnet or Opus</text>
+
+          <rect class="dg-box" x="560" y="20" width="150" height="66" rx="10"/>
+          <text class="dg-t" x="635" y="48" text-anchor="middle">Allowlisted tools</text>
+          <text class="dg-s" x="635" y="68" text-anchor="middle">read-only only</text>
+
+          <rect class="dg-warn" x="560" y="190" width="150" height="66" rx="10"/>
+          <text class="dg-t" x="635" y="218" text-anchor="middle">Workday</text>
+          <text class="dg-s" x="635" y="238" text-anchor="middle">REST + reports, as the user</text>
+
+          <rect class="dg-box" x="215" y="214" width="150" height="50" rx="10"/>
+          <text class="dg-t" x="290" y="244" text-anchor="middle">Text to speech</text>
+
+          <path class="dg-a" d="M160 53 H215"/>
+          <path class="dg-a" d="M290 86 V110"/>
+          <path class="dg-a" d="M505 130 L560 70"/>
+          <path class="dg-a" d="M635 86 V190"/>
+          <path class="dg-a" d="M560 223 L505 175"/>
+          <path class="dg-a" d="M290 190 V214"/>
+          <path class="dg-a" d="M215 239 H160"/>
+        </svg>
+        <figcaption>Speech stays on the device. Claude decides which tool to call. Workday is reached only through read-only, allowlisted calls made with the user's own sign-in.</figcaption>
+      </figure>
+
+      <h2>What I built</h2>
+      <ul>
+        <li><strong>The character.</strong> Concept art made with an image model, turned into a rigged 3D model, then given a custom face in Blender: mouth shapes for every sound, blinks, brows and smiles. It runs in the browser with three.js.</li>
+        <li><strong>Lip-sync that follows the voice.</strong> The text decides the mouth shape and the audio's loudness decides how far it opens, so speech and face stay together.</li>
+        <li><strong>Ears.</strong> Whisper speech recognition runs on the device, hands-free, with patient turn-taking so it doesn't cut people off mid-thought. Telugu runs on a larger local model.</li>
+        <li><strong>Brain.</strong> A Claude tool loop. Every turn starts on Haiku for speed, and an <code>escalate</code> tool hands harder questions to Sonnet or Opus. A daily spend cap keeps costs predictable.</li>
+        <li><strong>Workday.</strong> OAuth sign-in as the employee, plus a small allowlist of read-only REST and report calls. Results also appear as a table in a side panel, with CSV export.</li>
+      </ul>
+
+      <h2>Guardrails</h2>
+      <div class="callout"><p>Read-only by design: the agent has no tool that can change Workday. It only sees what the signed-in employee is already allowed to see. It asks before saying sensitive data out loud. Speech is transcribed on the device, and demos use a Workday demo tenant with test data only.</p></div>
+
+      <h2>What I learned</h2>
+      <p>Voice changes what "good" means. A screen can show a spinner, but a voice has to fill silence, wait for people who pause mid-sentence, and answer in one breath. Model routing mattered more than model choice. Most questions are simple, and starting on the fastest model is what makes the conversation feel natural.</p>
+
+      <div class="btns"><a class="btn primary" href="ai.html">Next: the MCP servers →</a><a class="btn" href="index.html">← Home</a></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Saketh Reddy Muthyala</span><span>Personal project. Views are my own. No employer data is shown on this site.</span></div></footer>
+</body>
+</html>
