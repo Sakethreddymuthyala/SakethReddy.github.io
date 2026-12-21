@@ -4,72 +4,54 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saketh Reddy Muthyala</title>
-<meta name="description" content="AI agents for Workday: a voice-first 3D AI companion, MCP servers that build Workday apps and agents, and more than a decade of Workday Payroll and integrations work.">
+<meta name="description" content="MCP servers that let AI agents build Workday Extend apps, orchestrations and integrations, and more than a decade of Workday Payroll and integrations work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=45">
 </head>
 <body class="wd">
-<!-- App bar, like a Workday Extend app -->
-<header class="wd-bar">
-  <div class="wd-wrap">
-    <a class="wd-app" href="index.html"><span class="wd-appicon">SR</span><span>Saketh Reddy Muthyala</span></a>
-    <nav class="wd-tabs navlinks" aria-label="Pages">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="avatar.html">Workday AI Agent</a>
-      <a href="ai.html">Workday MCP</a>
-      <a href="apps.html">Workday Extend Apps</a>
-      <a href="integrations.html">Workday Studio Integrations</a>
-    </nav>
-  </div>
-</header>
-
 <main class="wd-wrap wd-main">
 
   <!-- Profile header, like a worker profile -->
-  <section class="wd-card wd-profile">
+  <section class="wd-card wd-profile wd-profile-2">
     <img class="wd-photo" src="images/saketh.jpg" alt="Saketh Reddy Muthyala">
     <div class="wd-id">
       <h1>Saketh Reddy Muthyala</h1>
       <div class="wd-sme">Subject Matter Expert - Workday</div>
-      <div class="wd-skills">Workday HCM <i>•</i> Workday Extend <i>•</i> Agentic AI <i>•</i> Enterprise Automation <i>•</i> Integrations</div>
+      <div class="wd-skills">Workday HCM <i>•</i> Workday Extend <i>•</i> Extend AI <i>•</i> Orchestrations <i>•</i> Enterprise Automation <i>•</i> Integrations</div>
       <div class="wd-meta"><span>Newark, Delaware</span><span>10+ years Workday</span><span>Built on Claude</span></div>
     </div>
-    <div class="wd-actions">
-      <a class="wd-btn primary" href="Saketh_Reddy_Muthyala_Resume.pdf">Resume</a>
-      <a class="wd-btn" href="#contact">Contact</a>
-    </div>
+    <img class="wd-pro-badge" src="images/workday-pro-badge.png" alt="Workday Pro Certified" width="120" height="120">
   </section>
 
   <div class="wd-layout">
     <div>
+      <div class="wd-actions-row">
+        <a class="wd-btn primary" href="Saketh_Reddy_Muthyala_Resume.pdf">Resume</a>
+        <a class="wd-btn" href="#contact">Contact</a>
+      </div>
+      <h2 class="wd-h">About</h2>
+      <div class="wd-card wd-pad">
+        <p class="wd-about">I've spent more than a decade in Workday as an HCM subject matter expert, building Extend apps, orchestrations and integrations. Lately I've been building and using MCP servers that let Claude Code handle the build and testing of Workday apps, orchestrations and integrations, with a human in the loop on every change.</p>
+      </div>
       <h2 class="wd-h">Apps</h2>
       <div class="wd-worklets">
-        <a class="wd-card wd-worklet" href="avatar.html">
-          <div class="wd-wl-top"><img class="wd-wl-icon" src="images/jaya-app.jpg" alt=""><span class="wd-wl-num">01</span></div>
-          <h3>Workday AI Agent</h3>
-          <p>A voice-first 3D AI companion. Ask a Workday question out loud and hear the answer, read-only and as you. Claude picks Haiku, Sonnet or Opus by how hard the question is.</p>
-          <span class="wd-link">Meet the agent</span>
-        </a>
-        <a class="wd-card wd-worklet" href="ai.html">
-          <div class="wd-wl-top"><span class="wd-wl-icon c2">&lt;/&gt;</span><span class="wd-wl-num">02</span></div>
-          <h3>Workday MCP</h3>
-          <p>Teach AI coding agents Workday: 1,251 developer pages offline, 458 REST resources and 16 tools, so Claude can build agents, Extend apps, orchestrations and integrations.</p>
-          <span class="wd-link">See the MCP server</span>
-        </a>
-        <a class="wd-card wd-worklet" href="apps.html">
-          <div class="wd-wl-top"><span class="wd-wl-icon c3">EX</span><span class="wd-wl-num">03</span></div>
-          <h3>Workday Extend Apps</h3>
-          <p>In-Office Tracking, Test Data Manager and a Talent Management Hub, plus the orchestrations behind them: HR cases, reference data, tuition reimbursement.</p>
-          <span class="wd-link">See the Extend apps</span>
-        </a>
-        <a class="wd-card wd-worklet" href="integrations.html">
-          <div class="wd-wl-top"><span class="wd-wl-icon c4">ST</span><span class="wd-wl-num">04</span></div>
-          <h3>Workday Studio Integrations</h3>
-          <p>Benefit enrollments to payroll inputs, equity vesting to off-cycle pay, payroll interfaces to global providers, and keeping <span class="todo">[130]</span> integrations healthy in production.</p>
-          <span class="wd-link">See the Workday Studio Integrations</span>
-        </a>
+        <div class="wd-card xcard">
+          <div class="xcard-head"><span class="x-accent acc-purple" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 4l-3 16"/></svg></span><div class="x-titles"><h3>Workday MCP</h3><div class="x-sub">Built on Claude</div></div><span class="x-ind ind-green">In daily use</span></div>
+          <p class="xcard-body">MCP servers that let Claude build and test Extend apps, orchestrations and Studio integrations, with strict guardrails and a human approving every change.</p>
+          <div class="xcard-foot"><a class="x-btn" href="ai.html">See the MCP server</a></div>
+        </div>
+        <div class="wd-card xcard">
+          <div class="xcard-head"><span class="x-accent acc-blue" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><div class="x-titles"><h3>Workday Extend Apps</h3><div class="x-sub">3 apps · 3 orchestrations</div></div><span class="x-ind ind-green">Live</span></div>
+          <p class="xcard-body">In-Office Tracking, Test Data Manager and a Talent Management Hub, plus the orchestrations behind them: HR cases, tenant clean-up, tuition reimbursement.</p>
+          <div class="xcard-foot"><a class="x-btn" href="apps.html">See the Extend apps</a></div>
+        </div>
+        <div class="wd-card xcard">
+          <div class="xcard-head"><span class="x-accent acc-orange" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div class="x-titles"><h3>Production &amp; Releases</h3><div class="x-sub">130 integrations · R1/R2</div></div><span class="x-ind ind-blue">Ongoing</span></div>
+          <p class="xcard-body">Production support for 130 integrations at a 98% success rate, clean Workday data, and R1/R2 release readiness.</p>
+          <div class="xcard-foot"><a class="x-btn" href="maintenance.html">See production &amp; releases</a></div>
+        </div>
       </div>
 
       <h2 class="wd-h" id="experience">Experience</h2>
@@ -84,19 +66,104 @@
           </tbody>
         </table>
       </div>
+
+      <h2 class="wd-h" id="references">LinkedIn References</h2>
+      <div class="wd-card li-list">
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-april-andrioli.jpg?v=2" alt="April Andrioli" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">April Andrioli</div><div class="li-title">Sr. Director - Total Rewards at Sallie Mae</div><div class="li-meta">March 20, 2026, April was senior to Saketh but didn’t manage Saketh directly</div></div>
+          </div>
+          <blockquote>“Saketh is knowledgeable as well as savvy.   In addition to being responsive and supportive of the Benefits and Payroll teams, he is able to find alternative and/or customized solutions when needed.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-jonathan-sturm.jpg?v=2" alt="Jonathan Sturm" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Jonathan Sturm</div><div class="li-title">Digital Product Leader | Strategy | Design | Engineering | Delivery</div><div class="li-meta">April 7, 2023, Jonathan managed Saketh directly</div></div>
+          </div>
+          <blockquote>“Saketh is an all-around wonderful human being. Compassionate, extremely motivated, and highly skilled in his craft and in coaching and leading others.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-megan-goosey.jpg?v=2" alt="Megan Goosey" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Megan Goosey</div><div class="li-title">Manager, Site Content Strategy Ecomm, Walmart</div><div class="li-meta">March 8, 2023, Megan worked with Saketh on the same team</div></div>
+          </div>
+          <blockquote>“I worked with Saketh for over a year and a half on a very challenging project. Walmarts new HR Chatbot was in the beginning stages of launching. Saketh did nothing less than step up to the plate. He worked solo for much of the project and was the heartbeat of the entire operation from a Workday functional and integrations prospective. He provided flawless knowledge and expertise in the areas of Workday, Walmart, and complex system design. 
+
+As to his character, you cannot find a better example of leadership, dedication, and excellence. He never missed a meeting, never provided a wrong answer, and never snapped under extreme pressure.
+
+I would work with Saketh on any project in the future. He is truly so valuable and is willing to teach anyone who wishes to learn from him. I always felt more confident with him in the meeting room. 
+
+I consider Saketh a true professional and most importantly a friend. I cannot say enough!!”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-venkata-anaparti.jpg?v=2" alt="Venkata Anaparti" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Venkata Anaparti</div><div class="li-title">Senior Workday Solution Architect at G-P/Globalization Partners</div><div class="li-meta">March 7, 2023, Venkata managed Saketh directly</div></div>
+          </div>
+          <blockquote>“Saketh has good knowledge of Workday HCM  ( Functional Configuration and Integrations). He is a great team player. He is extremely reliable and supportive. He is a consistent achiever and is a great asset to any organization.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-rachel-stripling.jpg?v=2" alt="Rachel Stripling" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Rachel Stripling</div><div class="li-title">Project Manager</div><div class="li-meta">March 7, 2023, Rachel worked with Saketh on the same team</div></div>
+          </div>
+          <blockquote>“Saketh was instrumental in ensuring technical issues were resolved swiftly during our time together. He was kind, professional, and a clear communicator. His support and expertise on our project was absolutely needed, appreciated, and missed once he rolled off. Even after that, he still made himself available for questions, even though it wasn’t required. In short, he went above and beyond!”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-bonnie-kosiorek.jpg?v=2" alt="Bonnie Kosiorek" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Bonnie Kosiorek</div><div class="li-title">Sr Director, Global Payroll, Time &amp; Absence at Eli Lilly and Company</div><div class="li-meta">February 23, 2022</div></div>
+          </div>
+          <blockquote>“Saketh is an incredibly smart and knowledgeable colleague. But what I admire most about Saketh is his willingness to share that knowledge and teach others. It is a gift to be smart and able to teach other people complex and technical skills. Saketh possesses both patience and tenacity which are admirable traits. Anyone who has the fortunate opportunity to work alongside Saketh will surely come to appreciate the same qualities that I do.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-liza-stultz.jpg?v=2" alt="Liza Stultz" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Liza Stultz</div><div class="li-title">Senior Director Information Technology, Lilly USA</div><div class="li-meta">September 24, 2021, Liza worked with Saketh on the same team</div></div>
+          </div>
+          <blockquote>“Saketh is an amazing workday integrations technical lead. His professionalism, technical skill set and ability to work with customers is top notch.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-niki-lyons.jpg?v=2" alt="Niki Lyons" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Niki Lyons</div><div class="li-title">HR Technology Expert | Senior HR Director</div><div class="li-meta">September 9, 2021, Niki worked with Saketh but on different teams</div></div>
+          </div>
+          <blockquote>“Saketh made big impacts during this time at Elanco. He acted as a trusted partner to my team and we built a collaborative relationship over the time we worked together. I looked to Saketh for solutions, creativity, and technical expertise. He is a great asset to any technical team.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-ali-boehler.jpg?v=2" alt="Ali Boehler" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Ali Boehler</div><div class="li-title">Infosec Service Owner at Elanco</div><div class="li-meta">September 8, 2021, Ali worked with Saketh on the same team</div></div>
+          </div>
+          <blockquote>“Saketh has a unique talent of understanding complex business requests and translating them into practical technical requirements, while minimizing design debt. Balancing these three items has been proven time and again working with Saketh for the last two years. 
+
+Keep him in a role that could challenge the status quo and he will make it a better more efficient place to work.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-matt-cunningham.jpg?v=2" alt="Matt Cunningham" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Matt Cunningham</div><div class="li-title">Director Of Benefits at Simon Property Group</div><div class="li-meta">September 7, 2021, Matt worked with Saketh but on different teams</div></div>
+          </div>
+          <blockquote>“Saketh was a great help in the development of our Workday integrations for Elanco benefits.  Saketh was extremely knowledgeable about integration builds and fixes and went above and beyond to make sure all our benefit integrations were working properly at all times.  I enjoyed working with Saketh because of his willingness to help others and because of his expertise.”</blockquote>
+        </div>
+        <div class="li-row">
+          <div class="li-top">
+            <img class="li-av" src="images/ref-jennifer-vail.jpg?v=2" alt="Jennifer Vail" width="64" height="64" loading="lazy">
+            <div class="li-who"><div class="li-name">Jennifer Vail</div><div class="li-title">VP Compensation, Talent Development, and HRIS (Workday)</div><div class="li-meta">September 7, 2021, Jennifer worked with Saketh but on different teams</div></div>
+          </div>
+          <blockquote>“Saketh was a fantastic partner during our time at Elanco.  He was incredibly knowledgable about all things Workday integration based, was responsive, personable, accurate, and above all else immensely capable.  It was a pleasure working with Saketh - he is an asset to any organization. ”</blockquote>
+        </div>
+      </div>
     </div>
 
     <aside>
-      <h2 class="wd-h">About</h2>
-      <div class="wd-card wd-pad">
-        <p class="wd-about">I've spent more than a decade in Workday as an HCM subject matter expert, building Extend apps, Orchestrations and integrations. Lately I've been building an AI avatar that works the way I do: carefully, with accessibility designed in from the start. It doesn't just answer Workday questions out loud; it also responds with hand gestures, with ASL-style support. Alongside it, my MCP servers let Claude Code build Workday apps, orchestrations and integrations. Every change is approved by a person, by chat, voice or hand gesture.</p>
-      </div>
 
       <h2 class="wd-h">At a glance</h2>
       <div class="wd-card">
         <dl class="wd-facts">
           <div><dt>Workday experience</dt><dd>10+ years</dd></div>
-          <div><dt>Functional areas</dt><dd>Payroll, Absence, Time, Benefits, Core HCM</dd></div>
+          <div><dt>Functional areas</dt><dd>Core HCM, Payroll, Absence, Time Tracking, Benefits, Recruiting, Prism, Reporting, Integrations, Orchestrations, Extend Applications &amp; Extend AI</dd></div>
           <div><dt>Build tools</dt><dd>Studio, Extend, Orchestrate, EIB</dd></div>
           <div><dt>AI</dt><dd>Claude, MCP, agentic workflows</dd></div>
         </dl>
@@ -105,17 +172,19 @@
       <h2 class="wd-h">Certifications</h2>
       <div class="wd-card">
         <ul class="wd-certs">
-          <li><i>PAY</i><span>U.S. Payroll</span><small>2026</small></li>
-          <li><i>HCM</i><span>HCM Core</span><small>2026</small></li>
-          <li><i>SEC</i><span>Security</span><small></small></li>
-          <li><i>INT</i><span>Integrations Developer</span><small>2025</small></li>
-          <li><i>ORC</i><span>Orchestrate Developer</span><small>2025</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro Extend Certification</span><small>2026</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro Orchestrate Developer Certification</span><small>2025</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro Integrations Certification</span><small>2025</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro Security Certification</span><small>2026</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro U.S. Payroll Certification</span><small>2026</small></li>
+          <li><img class="wd-cert-badge" src="images/workday-pro-badge.png" alt="" width="40" height="40"><span>Workday Pro HCM Core Certification</span><small>2026</small></li>
         </ul>
       </div>
 
       <h2 class="wd-h" id="contact">Contact</h2>
       <div class="wd-card wd-pad wd-contact">
-        <a class="wd-btn primary" href="mailto:saketh.workday@gmail.com">saketh.workday@gmail.com</a>
+        <a class="wd-btn primary" href="mailto:saketh.workday@gmail.com">Email: saketh.workday@gmail.com</a>
+        <a class="wd-btn" href="tel:+13024310469">Phone: +1 (302) 431-0469</a>
         <a class="wd-btn" href="https://www.linkedin.com/in/sakethreddymuthyala/">LinkedIn</a>
       </div>
     </aside>

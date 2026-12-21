@@ -4,42 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workday MCP Servers</title>
-<meta name="description" content="How I use AI agents in Workday work, and the open-source MCP server I built for it.">
+<meta name="description" content="How I use AI agents in Workday work, and the MCP servers I built for it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=45">
 </head>
 <body>
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="index.html">Saketh Reddy Muthyala</a>
-    <nav class="navlinks">
-      <a href="avatar.html">Workday AI Agent</a>
-      <a href="ai.html" aria-current="page">Workday MCP</a>
-      <a href="apps.html">Workday Extend Apps</a>
-      <a href="integrations.html">Workday Studio Integrations</a>
-      <a class="hide-sm" href="index.html#contact">Contact</a>
-    </nav>
+<header class="sbar">
+  <div class="sbar-in">
+    <a class="sbar-id" href="index.html"><img src="images/saketh.jpg" alt="" width="40" height="40"><span><b>Saketh Reddy Muthyala</b><i>Subject Matter Expert - Workday</i></span></a>
+    <nav class="sbar-nav" aria-label="Pages"><a href="index.html">Home</a><a href="ai.html" aria-current="page">Workday MCP</a><a href="apps.html">Workday Extend Apps</a><a href="maintenance.html">Production &amp; Releases</a><a href="index.html#contact">Contact</a></nav>
+    <img class="sbar-badge" src="images/workday-pro-badge.png" alt="Workday Pro Certified" width="40" height="40">
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap article">
-      <div class="eyebrow">02 · MCP Server · Open source</div>
-      <h1>MCP servers that teach AI to build Workday</h1>
-      <p class="lede">General-purpose AI models guess at Workday web services, PMD syntax and security domains. So I gave them a source of truth they can search, and tools that check their work before anything reaches a tenant.</p>
-      <div class="btns">
-        <a class="btn primary" href="#"><span class="todo">[GitHub repos]</span></a>
-        <a class="btn" href="#how">How it works</a>
+  <section class="hero hero-net">
+    <div class="wrap hero-split">
+      <div class="hero-head">
+        <div class="eyebrow">01 · MCP Server · Built on Claude</div>
+        <h1>Developed MCP server to build Extend apps,<br class="br-wide"> orchestrations and Studio integrations</h1>
       </div>
+      <div class="hero-copy">
+        <p class="lede">To keep up with the pace of Workday development, AI models have to work with Workday's web services (GraphQL, WQL, REST and SOAP), PMD syntax and agent-ready tools, and its native security framework. So I built strict guardrails: the models search a trusted source and use tools that double-check security and the nature of each change before anything reaches a tenant.</p>
+        <p class="lede">Every change keeps a human in the loop. The MCP server drafts the work, validates it against Workday's documentation and tests it, then stops for the user's approval before anything is uploaded or deployed. That keeps the speed of AI-assisted building, used responsibly.</p>
+      </div>
+      <svg class="hero-art" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <circle class="hb-ring" cx="320" cy="260" r="110"/><circle class="hb-ring r2" cx="320" cy="260" r="215"/>
+      <path class="hb-flow" d="M320,51 L320,260" style="animation-delay:-0.00s"/><path class="hb-flow" d="M320,260 L405,121" style="animation-delay:-0.37s"/><path class="hb-flow" d="M501,173 L320,260" style="animation-delay:-0.74s"/><path class="hb-flow" d="M320,260 L476,283" style="animation-delay:-1.11s"/><path class="hb-flow" d="M471,397 L320,260" style="animation-delay:-1.48s"/><path class="hb-flow" d="M320,260 L364,418" style="animation-delay:-1.85s"/><path class="hb-flow" d="M264,461 L320,260" style="animation-delay:-2.22s"/><path class="hb-flow" d="M320,260 L201,368" style="animation-delay:-2.59s"/><path class="hb-flow" d="M123,290 L320,260" style="animation-delay:-2.96s"/><path class="hb-flow" d="M320,260 L177,191" style="animation-delay:-3.33s"/><path class="hb-flow" d="M212,84 L320,260" style="animation-delay:-3.70s"/>
+      <g class="hb-node"><rect x="288" y="38" width="63" height="26" rx="13"/><text x="320" y="55">Claude</text></g><g class="hb-node"><rect x="374" y="108" width="63" height="26" rx="13"/><text x="405" y="125">Extend</text></g><g class="hb-node"><rect x="452" y="160" width="99" height="26" rx="13"/><text x="501" y="177">Orchestrate</text></g><g class="hb-node"><rect x="444" y="270" width="63" height="26" rx="13"/><text x="476" y="288">Studio</text></g><g class="hb-node"><rect x="439" y="384" width="63" height="26" rx="13"/><text x="471" y="401">Tenant</text></g><g class="hb-node"><rect x="293" y="405" width="142" height="26" rx="13"/><text x="364" y="423">Agent-Ready Tools</text></g><g class="hb-node"><rect x="229" y="448" width="70" height="26" rx="13"/><text x="264" y="465">GraphQL</text></g><g class="hb-node"><rect x="180" y="355" width="42" height="26" rx="13"/><text x="201" y="372">WQL</text></g><g class="hb-node"><rect x="98" y="277" width="49" height="26" rx="13"/><text x="123" y="294">REST</text></g><g class="hb-node"><rect x="152" y="178" width="49" height="26" rx="13"/><text x="177" y="196">SOAP</text></g><g class="hb-node"><rect x="173" y="71" width="78" height="26" rx="13"/><text x="212" y="88">Security</text></g>
+      <g class="hb-hub"><circle cx="320" cy="260" r="34"/><circle class="hb-pulse" cx="320" cy="260" r="34"/><text x="320" y="265">MCP</text></g>
+    </svg>
     </div>
   </section>
 
   <section id="how">
     <div class="wrap">
-      <div class="eyebrow">What they build</div>
+      <div class="eyebrow">What MCP built</div>
       <h2>Four kinds of Workday work, one approach</h2>
       <div class="targets">
         <div class="target"><i>AI</i><b>Custom AI agents</b><span>Agent skills, AI Gateway, Skills Cloud and AI widgets</span></div>
@@ -47,85 +49,6 @@
         <div class="target"><i>OR</i><b>Orchestrations</b><span>Orchestration Builder flows, XPath transforms, BP service steps</span></div>
         <div class="target"><i>ST</i><b>Studio integrations</b><span>Inbound and outbound integrations and web service calls</span></div>
       </div>
-
-      <div class="cards" style="margin-top:28px">
-        <div class="card"><div class="eyebrow" style="margin:0">Server 1</div><h3>Workday Extend MCP Server</h3>
-          <p>For Extend apps, Orchestrations and Studio integrations. It comes with a web chat agent built on the Anthropic API that designs, writes and validates an app by itself.</p>
-          <div class="tags"><span class="tag">extend_*</span><span class="tag">16 tools</span><span class="tag">chat agent</span></div></div>
-        <div class="card"><div class="eyebrow" style="margin:0">Server 2</div><h3>Workday AI MCP Server</h3>
-          <p>A fork focused on Workday's AI platform: AI Gateway, Skills Cloud, AI widgets and agent skills. It runs side by side with the Extend server.</p>
-          <div class="tags"><span class="tag">ai_*</span><span class="tag">custom agents</span></div></div>
-      </div>
-      <p class="sub" style="margin-top:16px">Both are pure Python with zero dependencies, and they work with Claude Code, Claude Desktop or any <a href="https://modelcontextprotocol.io">MCP</a> client. The Workday documentation isn't redistributed: a script builds the searchable copy on your own machine.</p>
-
-      <figure class="figure">
-        <svg viewBox="0 0 720 260" role="img" aria-label="AI agent calls MCP tools, which search an offline Workday corpus, validate app source and run the Workday CLI with human approval">
-          <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="dg-head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-          <rect class="dg-box" x="10" y="95" width="150" height="70" rx="10"/>
-          <text class="dg-t" x="85" y="125" text-anchor="middle">AI agent</text>
-          <text class="dg-s" x="85" y="145" text-anchor="middle">Claude, via MCP</text>
-
-          <rect class="dg-key" x="225" y="70" width="170" height="120" rx="12"/>
-          <text class="dg-t" x="310" y="105" text-anchor="middle">MCP server</text>
-          <text class="dg-s" x="310" y="130" text-anchor="middle">16 tools</text>
-          <text class="dg-s" x="310" y="150" text-anchor="middle">zero dependencies</text>
-
-          <rect class="dg-box" x="460" y="10" width="250" height="62" rx="10"/>
-          <text class="dg-t" x="585" y="37" text-anchor="middle">Search</text>
-          <text class="dg-s" x="585" y="56" text-anchor="middle">1,251 docs · 458 REST resources</text>
-
-          <rect class="dg-box" x="460" y="99" width="250" height="62" rx="10"/>
-          <text class="dg-t" x="585" y="126" text-anchor="middle">Validate &amp; audit</text>
-          <text class="dg-s" x="585" y="145" text-anchor="middle">app source, mocks, best practices</text>
-
-          <rect class="dg-warn" x="460" y="188" width="250" height="62" rx="10"/>
-          <text class="dg-t" x="585" y="215" text-anchor="middle">Workday CLI</text>
-          <text class="dg-s" x="585" y="234" text-anchor="middle">deploys need human approval</text>
-
-          <path class="dg-a" d="M160 130 H225"/>
-          <path class="dg-a" d="M395 110 L460 45"/>
-          <path class="dg-a" d="M395 130 H460"/>
-          <path class="dg-a" d="M395 150 L460 215"/>
-        </svg>
-        <figcaption>The agent asks, and the server answers from real Workday material or checks the agent's work. Anything that changes a tenant stops for a person.</figcaption>
-      </figure>
-
-      <div class="cards three">
-        <div class="card"><h3>Knows the platform</h3><p>Offline search across Workday's public developer documentation, the full REST, GraphQL and SOAP catalogs, and 35 official example apps. Every answer is version-stamped and citable.</p></div>
-        <div class="card"><h3>Checks its own work</h3><p>Static validation of app source, mock-data checks and a best-practice audit, so problems show up on a laptop and not in a tenant build.</p></div>
-        <div class="card"><h3>Safe by default</h3><p>It refuses to log in for you, and it won't create, upload or deploy anything until a person approves that exact command.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="band">
-        <div>
-          <div class="eyebrow">Demo</div>
-          <h2>From question to validated app</h2>
-          <p>A 60-second screen recording: ask the agent for a Workday change, watch it search the docs, write the code, validate it and stop for approval before deploying.</p>
-        </div>
-        <div class="figure" style="margin:0;aspect-ratio:16/9;display:grid;place-items:center;text-align:center">
-          <span class="todo">[demo GIF or video]</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap article">
-      <div class="eyebrow">In practice</div>
-      <h2>How I use AI in Workday work</h2>
-      <ul>
-        <li><strong>Design:</strong> look up the right web service, business object or security domain, with a citation, before writing anything.</li>
-        <li><strong>Build:</strong> draft Extend pages, orchestrations and Studio logic, then validate them locally.</li>
-        <li><strong>Test:</strong> generate test scenarios and edge cases from the requirement, then track results in the test workbook.</li>
-        <li><strong>Document:</strong> turn a finished change into a runbook, a diagram or a training video.</li>
-      </ul>
-      <h2>Rules I hold myself to</h2>
-      <div class="callout"><p>No employee data goes to an AI model. Agents work from documentation, source code and test data only. Every tenant change is made or approved by a person, and the record of it never mentions AI as the approver.</p></div>
-      <div class="btns"><a class="btn" href="index.html">← Home</a></div>
     </div>
   </section>
 </main>
